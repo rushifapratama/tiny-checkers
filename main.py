@@ -59,7 +59,7 @@ def sc(b,s,d,a,bb,pl,q):
  global NN;NN+=1
  if NN>LM:raise A
  if q>=40:return 0
- k=(tuple(b),s,q);t=T.get(k)
+ k=(tuple(b),s,q if q+d>=40 else 0);t=T.get(k)
  if t and t[0]>=d and abs(t[1])<90000:
   v=t[1]
   if t[2]==0:return v
